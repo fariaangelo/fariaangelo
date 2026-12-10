@@ -37,7 +37,7 @@ Python • SQL • Power BI • Excel • Git • GitHub
 
 ## 📫 Contato
 
-[LinkedIn](https://linkedin.com/in/angelo-faria) • [Pechincha Mania](https://pechinchamania.com.br) • [NPR Logística](https://nprlogistica.com.br)
+[LinkedIn](https://linkedin.com/in/angelo-faria)
 
 ---
 
